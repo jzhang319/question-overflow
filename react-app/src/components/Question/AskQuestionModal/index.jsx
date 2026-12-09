@@ -1,8 +1,8 @@
 import "../../../context/Modal.css";
 import React, { useState } from "react";
-import { Modal } from "../../../context/Modal.js";
+import { Modal } from "../../../context/Modal";
 import { useSelector } from "react-redux";
-import AskQuestionForm from "./AskQuestionModal.js";
+import AskQuestionForm from "./AskQuestionModal";
 
 function AskQuestionModal() {
   const [showModal, setShowModal] = useState(false);
